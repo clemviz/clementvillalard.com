@@ -34,7 +34,7 @@
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "itemListElement": [
-        { "@type": "Service", "name": "End-to-end BI Solutions", "description": "Complete Power BI solutions from raw data to actionable insights." },
+        { "@type": "Service", "name": "End-to-end BI Solutions", "description": "Complete Power BI and Microsoft Fabric solutions from raw data to actionable insights." },
         { "@type": "Service", "name": "Bespoke Data Visualisation", "description": "Custom Deneb/Vega-Lite visuals inside Power BI and publication-grade outputs, tailored to your brand and data." },
         { "@type": "Service", "name": "Power BI Consulting", "description": "Need help with a specific Power BI project? From one-off report improvements and performance fixes to short-term advisory work, flexible engagements to fit your needs." }
       ]
@@ -330,9 +330,7 @@
        ============================================================ -->
   <nav class="site-nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
-      <a href="#home" class="nav-logo" aria-label="Excelsior BI — Home">
-        <img src="img/logos/logo_transparent.svg" alt="Excelsior BI" class="nav-logo-img" aria-hidden="true">
-      </a>
+      <a href="#home" class="nav-logo"><span>Clément <span class="accent">Villalard</span></span></a>
       <!-- Desktop links -->
       <div class="nav-links">
         <a href="#home"      class="nav-link">Home</a>
@@ -367,10 +365,10 @@
       <div class="container">
         <div class="hero-centered">
 
-          <img src="img/logos/full_logo_vertical.svg" alt="Excelsior BI" class="hero-logo-img">
+          <img src="img/logos/full_logo_signal_vertical.svg" alt="Clément Villalard. Clear data, clear mind." class="hero-logo-img">
 
           <p class="section-subtitle-light" style="text-align: center; max-width: 480px;">
-            Hi, I'm a <b>BI Developer and Consultant</b> specialising in Power BI and end-to-end data solutions. I design and deliver scalable reporting systems that turn complex data into reliable insights for better decision-making.
+            Hi, I'm a <b>BI Developer and Consultant</b> specialising in Power BI, Microsoft Fabric and end-to-end data solutions. I design and deliver scalable reporting systems that turn complex data into reliable insights for better decision-making.
           </p>
 
           <a href="#contact" class="btn btn-primary">Contact</a>
@@ -435,7 +433,7 @@
               </div>
               <div>
                 <div class="font-medium" style="font-size:0.8125rem; color: var(--text-mid); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.375rem;">Engagement</div>
-                <div style="font-size:1.05rem; font-weight: 500;">Power BI · Data visualisation · Dashboard</div>
+                <div style="font-size:1.05rem; font-weight: 500;">Power BI · Microsoft Fabric · Dashboard</div>
               </div>
             </div>
           </div>
@@ -536,7 +534,7 @@
               </svg>
             </div>
             <h3 class="service-pillar-title">End-to-end BI Solutions</h3>
-            <p class="service-pillar-desc">Complete Power BI solutions from raw data to actionable insights.</p>
+            <p class="service-pillar-desc">Complete Microsoft Fabric and Power BI solutions from raw data to actionable insights. I design and implement data models, reports, and dashboards tailored to your business needs.</p>
             <button class="service-expand-btn" aria-expanded="false" aria-controls="detail-bi" data-detail="detail-bi" aria-label="Learn more about End-to-end BI Solutions">
               <span aria-hidden="true">+</span>
             </button>
@@ -680,8 +678,9 @@
           <div class="visuals-filter-bar">
             <button class="filter-btn active" data-filter="all">Show All</button>
             <button class="filter-btn" data-filter="scenarios">Real-World Scenarios</button>
-            <button class="filter-btn" data-filter="powerbi">Power BI</button>
-            <button class="filter-btn" data-filter="deneb">Deneb</button>
+            <!-- Hidden for now: remove the hidden attribute to restore -->
+            <button class="filter-btn" data-filter="powerbi" hidden>Power BI</button>
+            <button class="filter-btn" data-filter="deneb" hidden>Deneb</button>
             <button class="filter-btn" data-filter="matplotlib">Data Viz</button>
           </div>
         </div>
@@ -823,7 +822,8 @@
       </div><!-- /#contributions-panel -->
 
       <!-- ---- POWER BI DASHBOARDS ---- -->
-      <div class="visuals-group" data-group="powerbi">
+      <!-- Hidden for now: remove the hidden attribute to restore -->
+      <div class="visuals-group" data-group="powerbi" hidden>
       <section class="section scroll-target-deep" id="dashboards" style="background: var(--white);" aria-labelledby="dashboards-heading">
         <div class="container">
 
@@ -928,7 +928,8 @@
       </section>
       </div><!-- /.visuals-group[powerbi] -->
 
-      <div class="visuals-group" data-group="deneb">
+      <!-- Hidden for now: remove the hidden attribute to restore -->
+      <div class="visuals-group" data-group="deneb" hidden>
       <!-- ---- DENEB / VEGA-LITE TEMPLATES ---- -->
       <section class="section scroll-target-deep" id="deneb" style="background: var(--light-bg);" aria-labelledby="deneb-portfolio-heading">
         <div class="container">
@@ -1183,7 +1184,7 @@
     <div class="container">
       <div class="footer-inner">
         <p class="text-xs" style="color: #555;">© 2026 Clément Villalard. All rights reserved.</p>
-        <p class="footer-tagline">Elevate your insights</p>
+        <p class="footer-tagline">Clear data, clear mind</p>
         <div class="hero-social">
           <a href="https://www.linkedin.com/in/clementvillalard" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn profile">
             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
