@@ -35,7 +35,7 @@
       "@type": "OfferCatalog",
       "itemListElement": [
         { "@type": "Service", "name": "End-to-end BI Solutions", "description": "Complete Power BI and Microsoft Fabric solutions from raw data to actionable insights." },
-        { "@type": "Service", "name": "Bespoke Data Visualisation", "description": "Custom Deneb/Vega-Lite visuals inside Power BI and publication-grade outputs, tailored to your brand and data." },
+        { "@type": "Service", "name": "Bespoke Data Visualisation", "description": "Custom Deneb/Vega-Lite visuals and bespoke Power BI custom visuals (.pbiviz) inside Power BI, plus publication-grade outputs, tailored to your brand and data." },
         { "@type": "Service", "name": "Power BI Consulting", "description": "Need help with a specific Power BI project? From one-off report improvements and performance fixes to short-term advisory work, flexible engagements to fit your needs." }
       ]
     }
@@ -156,6 +156,17 @@
       border-top-color: var(--text-dark);
     }
     .cert-item:hover .cert-tooltip { opacity: 1; }
+
+    /* ---- Toolkit strip (reuses the cert-* item styles) ---- */
+    .toolkit-strip {
+      background: var(--dark);
+      border-color: var(--border);
+    }
+    .toolkit-strip .cert-tooltip {
+      background: var(--white);
+      color: var(--text-dark);
+    }
+    .toolkit-strip .cert-tooltip::after { border-top-color: var(--white); }
 
   
 
@@ -368,7 +379,7 @@
           <img src="img/logos/full_logo_signal_vertical.svg" alt="Clément Villalard. Clear data, clear mind." class="hero-logo-img">
 
           <p class="section-subtitle-light" style="text-align: center; max-width: 480px;">
-            Hi, I'm a <b>BI Developer and Consultant</b> specialising in Power BI, Microsoft Fabric and end-to-end data solutions. I design and deliver scalable reporting systems that turn complex data into reliable insights for better decision-making.
+            Hi, I'm a <b>Senior BI Developer and Consultant</b> specialising in Power BI, Microsoft Fabric and end-to-end data solutions. I design and deliver scalable reporting systems that turn complex data into reliable insights for better decision-making.
           </p>
 
           <a href="#contact" class="btn btn-primary">Contact</a>
@@ -420,7 +431,7 @@
               My work focuses on building scalable reporting systems that reduce manual effort, improve data reliability, and enable faster, more informed decision-making.
             </p>
             <p style="color: var(--text-dark); line-height: 1.8;">
-              Alongside my current role, I take on a limited number of BI consulting engagements and am available for contract opportunities.
+              Alongside my current role, I take on a limited number of BI consulting engagements.
             </p>
 
             <div class="divider mt-8 mb-8"></div>
@@ -504,11 +515,58 @@
         <p style="color: var(--text-dark); line-height: 1.8; margin-bottom: 1.25rem;">
           I focus on efficiency and automation in every solution I build. The goal is simple: reduce manual effort, improve data reliability, and help teams make faster, better decisions.
         </p>
-        <p style="color: var(--text-dark); line-height: 1.8;">
+        <p style="color: var(--text-dark); line-height: 1.8; margin-bottom: 1.25rem;">
           While Power BI is powerful out of the box, the real value comes from pushing it further. Using advanced DAX, custom visuals, and Microsoft Fabric, I build tailored solutions that go beyond reporting, turning data into a true competitive advantage.
+        </p>
+        <p style="color: var(--text-dark); line-height: 1.8;">
+          I'm embracing AI capabilities to speed up development while ensuring that the solutions I deliver are robust, reliable, and maintainable. My focus is on creating BI systems that are not just functional, but also scalable and future-proof.
         </p>
       </div>
     </section>
+
+    <!-- ============================================================
+         TOOLKIT STRIP
+         ============================================================ -->
+    <div class="certs-strip toolkit-strip" aria-label="Toolkit">
+      <div class="container">
+        <span class="overline" style="display:block; text-align:center; margin-bottom:1.5rem;">Toolkit</span>
+        <ul class="certs-list">
+
+          <!-- Power BI -->
+          <li class="cert-item">
+            <div class="cert-logo" style="background: transparent;">
+              <img src="img/tools/powerbi.png" alt="Power BI logo" style="width:56px; height:56px; object-fit:contain;" />
+            </div>
+            <span class="cert-tooltip">Power BI</span>
+          </li>
+
+          <!-- Microsoft Fabric -->
+          <li class="cert-item">
+            <div class="cert-logo" style="background: transparent;">
+              <img src="img/tools/fabric.png" alt="Microsoft Fabric logo" style="width:56px; height:56px; object-fit:contain;" />
+            </div>
+            <span class="cert-tooltip">Microsoft Fabric</span>
+          </li>
+
+          <!-- Python -->
+          <li class="cert-item">
+            <div class="cert-logo" style="background: transparent;">
+              <img src="img/tools/python.png" alt="Python logo" style="width:56px; height:56px; object-fit:contain;" />
+            </div>
+            <span class="cert-tooltip">Python | PySpark</span>
+          </li>
+
+          <!-- SQL -->
+          <li class="cert-item">
+            <div class="cert-logo" style="background: transparent;">
+              <img src="img/tools/sql.png" alt="SQL logo" style="width:56px; height:56px; object-fit:contain;" />
+            </div>
+            <span class="cert-tooltip">SQL | Spark SQL</span>
+          </li>
+
+        </ul>
+      </div>
+    </div>
 
     <!-- ============================================================
          SERVICES
@@ -576,7 +634,7 @@
               <div>
                 <h4 class="font-medium mb-3" style="font-size: 1rem; color: var(--text-dark);">About this service</h4>
                 <p style="color: var(--text-body); font-size: 0.9375rem; line-height: 1.7; margin-bottom: 1.25rem;">
-                  I embed with your team to design, build and deliver complete Power BI solutions, from data modelling and DAX development through to executive dashboards and user adoption. Typically engaged for several months.
+                  I design and deliver complete Power BI solutions as clearly scoped projects, from data modelling and DAX development through to executive dashboards, documentation and handover to your team.
                 </p>
                 <h4 class="font-medium mb-3" style="font-size: 1rem; color: var(--text-dark);">What's included</h4>
                 <ul class="check-list mb-4">
@@ -587,12 +645,12 @@
                   <li>User adoption and handover</li>
                 </ul>
                 <div class="flex gap-2" style="flex-wrap: wrap;">
-                  <span class="tag-neutral">3+ months engagements</span>
-                  <span class="tag-neutral">Remote / hybrid</span>
+                  <span class="tag-neutral">Project-based</span>
+                  <span class="tag-neutral">Remote</span>
                 </div>
               </div>
               <div>
-                <a href="#contact" class="btn btn-primary">Discuss an engagement</a>
+                <a href="#contact" class="btn btn-primary">Discuss a project</a>
               </div>
             </div>
           </div>
@@ -603,11 +661,12 @@
               <div>
                 <h4 class="font-medium mb-3" style="font-size: 1rem; color: var(--text-dark);">About this service</h4>
                 <p style="color: var(--text-body); font-size: 0.9375rem; line-height: 1.7; margin-bottom: 1.25rem;">
-                  Off-the-shelf visuals rarely tell the full story. I design and build bespoke, publication-grade visualisations using Deneb/Vega-Lite inside Power BI and Matplotlib for standalone outputs, tailored to your brand, your data and your audience.
+                  Off-the-shelf visuals rarely tell the full story. I design and build bespoke, publication-grade visualisations using Deneb/Vega-Lite inside Power BI and Matplotlib for standalone outputs, tailored to your brand, your data and your audience. When your organisation needs something truly specific, I can also develop custom Power BI visuals (.pbiviz) built around your exact requirements.
                 </p>
                 <h4 class="font-medium mb-3" style="font-size: 1rem; color: var(--text-dark);">What's included</h4>
                 <ul class="check-list mb-4">
                   <li>Deneb / Vega-Lite custom visuals inside Power BI</li>
+                  <li>Custom Power BI visuals (.pbiviz) designed for your organisation's needs</li>
                   <li>Organisational template packages</li>
                   <li>Publication-grade Matplotlib visualisations</li>
                   <li>Tailored to your brand and colour palette</li>
@@ -1134,7 +1193,7 @@
             <span class="overline">Contact</span>
             <h2 class="section-title-light mb-2" id="contact-heading">Let's talk.</h2>
             <p style="color: var(--body-grey); font-size: 0.9375rem; margin-bottom: 2rem; line-height: 1.7;">
-              Feel free to reach out if you want to discuss a project or have any questions. I'm reachable by email, LinkedIn message, or phone.
+              I take on a limited number of part-time projects alongside my current role. Feel free to reach out if you want to discuss a project or have any questions. I'm reachable by email or LinkedIn message.
             </p>
 
             <div style="display: flex; flex-direction: column; gap: 1.25rem;">
@@ -1153,14 +1212,6 @@
                   <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                 </svg>
                 <span style="font-size: 0.9375rem;">linkedin.com/in/clementvillalard</span>
-              </a>
-
-              <!-- Phone -->
-              <a href="tel:+447857923055" style="display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; color: var(--white); text-decoration: none; transition: background 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.background='rgba(255,255,255,0.04)'">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0; color: var(--teal);" aria-hidden="true">
-                  <path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
-                </svg>
-                <span style="font-size: 0.9375rem;">+44 7857 923 055</span>
               </a>
 
             </div>
